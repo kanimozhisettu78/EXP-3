@@ -56,12 +56,6 @@ To control the status of the given lamp by using two-way switches.
 <img width="270" height="168" alt="Screenshot 2026-12-05 233612" src="https://github.com/user-attachments/assets/b723832f-0a29-40b1-82d2-adb894a28cbb" />
 
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
 
 ## B. CROSS CONNECTION
 
@@ -76,12 +70,6 @@ To control the status of the given lamp by using two-way switches.
 <img width="303" height="177" alt="Screenshot 2026-12-05 233316" src="https://github.com/user-attachments/assets/9e375fea-869c-493c-b7b8-7064e37bd075" />
 
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
 
 ## SIMULATION USING PROTEUS
 
